@@ -1,0 +1,218 @@
+[
+  {
+    "province": "Eastern Cape",
+    "towns": [
+      {
+        "town": "East London",
+        "stores": [
+          { "name": "PEP Vincent Park", "code": "EC001" },
+          { "name": "PEP Hemingways Mall", "code": "EC002" }
+        ]
+      },
+      {
+        "town": "Gqeberha",
+        "stores": [
+          { "name": "PEP Greenacres", "code": "EC003" },
+          { "name": "PEP Baywest Mall", "code": "EC004" }
+        ]
+      },
+      {
+        "town": "Mthatha",
+        "stores": [
+          { "name": "PEP Mthatha Plaza", "code": "EC005" }
+        ]
+      }
+    ]
+  },
+  {
+    "province": "Free State",
+    "towns": [
+      {
+        "town": "Bloemfontein",
+        "stores": [
+          { "name": "PEP Mimosa Mall", "code": "FS001" },
+          { "name": "PEP Loch Logan", "code": "FS002" }
+        ]
+      },
+      {
+        "town": "Welkom",
+        "stores": [
+          { "name": "PEP Goldfields Mall", "code": "FS003" }
+        ]
+      }
+    ]
+  },
+  {
+    "province": "Gauteng",
+    "towns": [
+      {
+        "town": "Johannesburg",
+        "stores": [
+          { "name": "PEP Sandton City", "code": "JHB045" },
+          { "name": "PEP Rosebank Mall", "code": "JHB046" },
+          { "name": "PEP Carlton Centre", "code": "JHB001" },
+          { "name": "PEP Eastgate", "code": "JHB004" },
+          { "name": "PEP Cresta", "code": "JHB005" }
+        ]
+      },
+      {
+        "town": "Pretoria",
+        "stores": [
+          { "name": "PEP Menlyn Mall", "code": "PTA012" },
+          { "name": "PEP Brooklyn Mall", "code": "PTA013" },
+          { "name": "PEP Centurion Mall", "code": "PTA003" }
+        ]
+      },
+      {
+        "town": "Soweto",
+        "stores": [
+          { "name": "PEP Maponya Mall", "code": "SOW001" },
+          { "name": "PEP Jabulani Mall", "code": "SOW002" }
+        ]
+      }
+    ]
+  },
+  {
+    "province": "KwaZulu-Natal",
+    "towns": [
+      {
+        "town": "Durban",
+        "stores": [
+          { "name": "PEP Gateway", "code": "DBN001" },
+          { "name": "PEP Pavilion", "code": "DBN002" },
+          { "name": "PEP Musgrave Centre", "code": "DBN003" }
+        ]
+      },
+      {
+        "town": "Pietermaritzburg",
+        "stores": [
+          { "name": "PEP Liberty Midlands Mall", "code": "PMB001" }
+        ]
+      },
+      {
+        "town": "Richards Bay",
+        "stores": [
+          { "name": "PEP Boardwalk", "code": "RCB001" }
+        ]
+      }
+    ]
+  },
+  {
+    "province": "Limpopo",
+    "towns": [
+      {
+        "town": "Polokwane",
+        "stores": [
+          { "name": "PEP Mall of the North", "code": "PLK001" },
+          { "name": "PEP Savannah Mall", "code": "PLK002" }
+        ]
+      },
+      {
+        "town": "Thohoyandou",
+        "stores": [
+          { "name": "PEP Thavhani Mall", "code": "THO001" }
+        ]
+      }
+    ]
+  },
+  {
+    "province": "Mpumalanga",
+    "towns": [
+      {
+        "town": "Emalahleni",
+        "stores": [
+          { "name": "PEP Emalahleni Mall", "code": "EML001" },
+          { "name": "PEP Highveld Mall", "code": "EML002" },
+          { "name": "PEP Witbank CBD", "code": "EML003" }
+        ]
+      },
+      {
+        "town": "Mbombela",
+        "stores": [
+          { "name": "PEP Riverside Mall", "code": "MBB001" },
+          { "name": "PEP Nelspruit Crossing", "code": "MBB002" },
+          { "name": "PEP Ilanga Mall", "code": "MBB003" }
+        ]
+      },
+      {
+        "town": "Secunda",
+        "stores": [
+          { "name": "PEP Secunda Mall", "code": "SEC001" }
+        ]
+      },
+      {
+        "town": "Middelburg",
+        "stores": [
+          { "name": "PEP Middelburg Mall", "code": "MDB001" }
+        ]
+      }
+    ]
+  },
+  {
+    "province": "North West",
+    "towns": [
+      {
+        "town": "Rustenburg",
+        "stores": [
+          { "name": "PEP Waterfall Mall", "code": "RSB001" },
+          { "name": "PEP Rustenburg Mall", "code": "RSB002" }
+        ]
+      },
+      {
+        "town": "Klerksdorp",
+        "stores": [
+          { "name": "PEP Matlosana Mall", "code": "KLD001" }
+        ]
+      },
+      {
+        "town": "Mahikeng",
+        "stores": [
+          { "name": "PEP Mega City", "code": "MFK001" }
+        ]
+      }
+    ]
+  },
+  {
+    "province": "Northern Cape",
+    "towns": [
+      {
+        "town": "Kimberley",
+        "stores": [
+          { "name": "PEP North Cape Mall", "code": "KIM001" }
+        ]
+      },
+      {
+        "town": "Upington",
+        "stores": [
+          { "name": "PEP Kalahari Mall", "code": "UPT001" }
+        ]
+      }
+    ]
+  },
+  {
+    "province": "Western Cape",
+    "towns": [
+      {
+        "town": "Cape Town",
+        "stores": [
+          { "name": "PEP Canal Walk", "code": "CPT001" },
+          { "name": "PEP V&A Waterfront", "code": "CPT002" },
+          { "name": "PEP Cavendish Square", "code": "CPT003" },
+          { "name": "PEP Tyger Valley", "code": "CPT004" }
+        ]
+      },
+      {
+        "town": "Stellenbosch",
+        "stores": [
+          { "name": "PEP Eikestad Mall", "code": "STB001" }
+        ]
+      },
+      {
+        "town": "George",
+        "stores": [
+          { "name": "PEP Garden Route Mall", "code": "GRG001" }
+        ]
+      }
+    ]
+  }
+]
